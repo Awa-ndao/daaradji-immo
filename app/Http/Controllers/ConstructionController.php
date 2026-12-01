@@ -84,8 +84,8 @@ class ConstructionController extends Controller
 
         // Créer les 3 étapes automatiquement
         $etapes = [
-            ['numero' => 1, 'nom' => 'fondement',  'statut' => 'en_attente'],
-            ['numero' => 2, 'nom' => 'elevation',  'statut' => 'en_attente'],
+            ['numero' => 1, 'nom' => 'fondation',  'statut' => 'en_attente'],
+            ['numero' => 2, 'nom' => 'élévation',  'statut' => 'en_attente'],
             ['numero' => 3, 'nom' => 'finition',   'statut' => 'en_attente'],
         ];
 

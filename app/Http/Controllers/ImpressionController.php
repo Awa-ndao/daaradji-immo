@@ -97,7 +97,7 @@ class ImpressionController extends Controller
 
     private function designation(Facture $f): string
     {
-        $etapes = ['fondement' => 'fondement', 'elevation' => 'élévation', 'finition' => 'finition'];
+        $etapes = ['fondation' => 'fondation', 'élévation' => 'élévation', 'finition' => 'finition'];
         return match ($f->type) {
             'loyer'        => 'Loyer',
             'caution'      => 'Caution de location',

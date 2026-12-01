@@ -45,7 +45,7 @@
   <p>L'Agence s'engage à réaliser une construction de <b>{{ $operation->niveaux }} niveau(x)</b>{{ $operation->superficie ? ' sur ' . $operation->superficie . ' m²' : '' }},
      pour un montant total de <b>{{ Montant::fcfa($operation->montant_total) }}</b> ({{ Montant::enLettres($operation->montant_total) }}).</p>
   <h2>Article 3 — Étapes et versements</h2>
-  <p>Les travaux se déroulent en trois étapes successives — fondement, élévation, finition. Chaque étape donne lieu à un versement du Client et à une facture de l'Agence. Une étape ne commence qu'après la fin de la précédente.</p>
+  <p>Les travaux se déroulent en trois étapes successives — fondation, élévation, finition. Chaque étape donne lieu à un versement du Client et à une facture de l'Agence. Une étape ne commence qu'après la fin de la précédente.</p>
   <h2>Article 4 — Délai et livraison</h2>
   <p>Les travaux débutent le <b>{{ \Carbon\Carbon::parse($operation->date_debut)->format('d/m/Y') }}</b>. La livraison est constatée par un procès-verbal de remise des clés.</p>
 @endif
