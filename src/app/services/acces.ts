@@ -19,9 +19,11 @@ export const ACCES: Record<string, Role[]> = {
   paiements: [...DIRECTION, 'comptable'],
   proprietaires: [...DIRECTION, 'agent'],
   mandats: [...DIRECTION, 'agent'],
-  demarches: [...DIRECTION, 'agent'],
+  // Masqué : hors périmètre de la fiche de dépôt (prévu dans une prochaine version)
+  demarches: [],
   commissions: [...DIRECTION, 'comptable'],
-  salaires: [...DIRECTION, 'comptable'],
+  // Masqué : hors périmètre de la fiche de dépôt (prévu dans une prochaine version)
+  salaires: [],
   journal: DIRECTION,
   corbeille: DIRECTION,
   utilisateurs: DIRECTION

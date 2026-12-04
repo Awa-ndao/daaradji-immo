@@ -248,7 +248,7 @@
           </div>
 
           <!-- Salaire mensuel de base (le propriétaire n'est pas salarié ; l'administrateur ne fixe pas le sien) -->
-          @if (form.role && form.role !== 'proprietaire' && !(estAdmin() && editingId !== null && estMoi({ id: editingId }))) {
+          @if (false && form.role && form.role !== 'proprietaire' && !(estAdmin() && editingId !== null && estMoi({ id: editingId }))) {
             <div class="full">
               <label class="lab" for="user-salaire">Salaire mensuel de base</label>
               <div class="inp"><i class="bi bi-wallet2"></i>
